@@ -5,6 +5,10 @@
 </p>
 
 # ✈️ AIAA DBF Open Engineering Framework & Autopilot Suite
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### Üniversite ve Mühendislik Takımları için Açık Kaynaklı DBF Tasarım, Analiz, Otonomi ve Simülasyon Ekosistemi
 
 [![Standart: C++20](https://img.shields.io/badge/Standart-C%2B%2B20-blue.svg?style=for-the-badge&logo=c%2B%2B)](https://isocpp.org/)
